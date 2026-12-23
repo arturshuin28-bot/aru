@@ -1,0 +1,29 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: #050507;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+
+#bouquet-canvas {
+  display: block;
+  width: 100vw;
+  height: 100dvh;
+  touch-action: none;
+  cursor: pointer;
+}
+
+#bouquet-canvas:active {
+  cursor: grabbing;
+}
